@@ -48,8 +48,10 @@ namespace muhasebeb
 
             }
         }
+
         private async void MusteriEkle_Load(object sender, EventArgs e)
         {
+           helper.StyleListView(listView1);
             listView1.AutoResizeColumns(ColumnHeaderAutoResizeStyle.HeaderSize);
             pictureBox1.Image = Image.FromFile(Path.Combine(Application.StartupPath, @"../../Kaynaklar/remove.png"));
             await getir();

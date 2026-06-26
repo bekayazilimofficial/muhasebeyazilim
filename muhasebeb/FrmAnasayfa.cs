@@ -55,6 +55,11 @@ namespace muhasebeb
                 MusteriEkle frmMusteriler = new MusteriEkle();
                 frmMusteriler.ShowDialog();
             }
+            else if ( btn.Tag.ToString() == "TAHSİLATLAR")
+            {
+                FrmTahsilatlar frmTahsilatlar = new FrmTahsilatlar();
+                frmTahsilatlar.ShowDialog();
+            }
         }
     }
 }
